@@ -1,0 +1,16 @@
+﻿{
+    "data":  [
+                 {
+                     "code":  "BR",
+                     "currencyCodes":  [
+                                           "BRL"
+                                       ],
+                     "name":  "Brazil",
+                     "wikiDataId":  "Q155"
+                 }
+             ],
+    "metadata":  {
+                     "currentOffset":  0,
+                     "totalCount":  1
+                 }
+}

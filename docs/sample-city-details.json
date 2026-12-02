@@ -1,0 +1,20 @@
+﻿{
+    "data":  {
+                 "id":  12508,
+                 "wikiDataId":  "Q2887",
+                 "type":  "CITY",
+                 "city":  "Santiago",
+                 "name":  "Santiago",
+                 "country":  "Chile",
+                 "countryCode":  "CL",
+                 "region":  "Santiago Metropolitan Region",
+                 "regionCode":  "RM",
+                 "regionWdId":  "Q2131",
+                 "elevationMeters":  575,
+                 "latitude":  -33.4375,
+                 "longitude":  -70.65,
+                 "population":  6257516,
+                 "timezone":  "America__Santiago",
+                 "deleted":  false
+             }
+}

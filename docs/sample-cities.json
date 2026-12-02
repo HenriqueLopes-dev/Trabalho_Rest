@@ -1,0 +1,52 @@
+﻿{
+    "links":  [
+                  {
+                      "rel":  "first",
+                      "href":  "/v1/geo/cities?offset=0\u0026limit=2\u0026namePrefix=San\u0026sort=-population"
+                  },
+                  {
+                      "rel":  "next",
+                      "href":  "/v1/geo/cities?offset=2\u0026limit=2\u0026namePrefix=San\u0026sort=-population"
+                  },
+                  {
+                      "rel":  "last",
+                      "href":  "/v1/geo/cities?offset=16708\u0026limit=2\u0026namePrefix=San\u0026sort=-population"
+                  }
+              ],
+    "data":  [
+                 {
+                     "id":  12508,
+                     "wikiDataId":  "Q2887",
+                     "type":  "CITY",
+                     "city":  "Santiago",
+                     "name":  "Santiago",
+                     "country":  "Chile",
+                     "countryCode":  "CL",
+                     "region":  "Santiago Metropolitan Region",
+                     "regionCode":  "RM",
+                     "regionWdId":  "Q2131",
+                     "latitude":  -33.4375,
+                     "longitude":  -70.65,
+                     "population":  6257516
+                 },
+                 {
+                     "id":  140914,
+                     "wikiDataId":  "Q45632",
+                     "type":  "ADM2",
+                     "city":  "Santiago province",
+                     "name":  "Santiago province",
+                     "country":  "Chile",
+                     "countryCode":  "CL",
+                     "region":  "Santiago Metropolitan Region",
+                     "regionCode":  "RM",
+                     "regionWdId":  "Q2131",
+                     "latitude":  -33.416666666,
+                     "longitude":  -70.55,
+                     "population":  5250565
+                 }
+             ],
+    "metadata":  {
+                     "currentOffset":  0,
+                     "totalCount":  16710
+                 }
+}
