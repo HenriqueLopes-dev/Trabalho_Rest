@@ -42,7 +42,7 @@ Alternativa: definir variável de ambiente `RAPIDAPI_KEY`.
 Na raiz do projeto:
 
 ```powershell
-$env:JAVA_HOME="C:\Users\junia\.jdks\ms-21.0.7"
+$env:JAVA_HOME="CAMINHO_ATE_JDK\.jdks\ms-21.0.7"
 New-Item -ItemType Directory -Force build\classes,dist | Out-Null
 $files = Get-ChildItem -Recurse src -Filter *.java | % FullName
 & "$env:JAVA_HOME\bin\javac.exe" -d build\classes -encoding UTF-8 $files
