@@ -1,5 +1,7 @@
 ﻿# Documento de Entrega - ProjetoRestSD
 
+> **Versão oficial em LaTeX:** `docs/Entrega.tex` (PDF gerado: `docs/Entrega.pdf`). Esta versão em Markdown é um resumo e mantém os mesmos dados de exemplo.
+
 ## 1. Descrição geral da API REST utilizada
 
 **Serviço:** GeoDB Cities API (Wirefreethought), disponibilizada via RapidAPI.  
@@ -46,14 +48,14 @@ curl --get --include "https://wft-geo-db.p.rapidapi.com/v1/geo/cities?namePrefix
       "name": "Santiago",
       "country": "Chile",
       "countryCode": "CL",
-      "region": "Santiago Metropolitan",
+      "region": "Santiago Metropolitan Region",
       "regionCode": "RM",
-      "latitude": -33.45,
-      "longitude": -70.666666666,
-      "population": 4837295
+      "latitude": -33.4375,
+      "longitude": -70.65,
+      "population": 6257516
     }
   ],
-  "metadata": { "currentOffset": 0, "totalCount": 530 }
+  "metadata": { "currentOffset": 0, "totalCount": 16710 }
 }
 ```
 
@@ -84,12 +86,12 @@ curl --get --include "https://wft-geo-db.p.rapidapi.com/v1/geo/cities/12508" \
     "name": "Santiago",
     "country": "Chile",
     "countryCode": "CL",
-    "region": "Santiago Metropolitan",
+    "region": "Santiago Metropolitan Region",
     "regionCode": "RM",
-    "elevationMeters": 521,
-    "latitude": -33.45,
-    "longitude": -70.666666666,
-    "population": 4837295,
+    "elevationMeters": 575,
+    "latitude": -33.4375,
+    "longitude": -70.65,
+    "population": 6257516,
     "timezone": "America__Santiago",
     "distance": null,
     "deleted": false,
@@ -167,5 +169,5 @@ java -jar dist/ProjetoRestSD.jar
 
 ## 4. Entrega
 - Projeto NetBeans clássico com código-fonte e `dist/ProjetoRestSD.jar`.
-- Documento: `docs/Entrega.md`.
-- Pitch: gravar vídeo de até 3 minutos demonstrando as chamadas GET e informar o link na entrega do Canvas. Apenas um membro envia, listando a equipe.
+- Documento oficial em LaTeX: `docs/Entrega.tex` (PDF: `docs/Entrega.pdf`); resumo em `docs/Entrega.md`.
+- Pitch: slides em `docs/Pitch.pdf` (fonte em `docs/Pitch.tex`) e roteiro com as falas em `docs/Pitch-Falas.md`. Gravar vídeo de até 3 minutos demonstrando as chamadas GET e informar o link na entrega do Canvas. Apenas um membro envia, listando a equipe.
