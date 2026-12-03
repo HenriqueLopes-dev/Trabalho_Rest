@@ -5,6 +5,8 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Properties;
 
 public class GeoDbConfig {
@@ -24,8 +26,8 @@ public class GeoDbConfig {
 
     public static GeoDbConfig load() throws IOException {
         Properties props = new Properties();
-        Path local = Path.of("config.properties");
-        if (Files.exists(local)) {
+        Path local = findConfig();
+        if (local != null) {
             try (InputStream in = new FileInputStream(local.toFile());
                  java.io.InputStreamReader reader = new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8)) {
                 props.load(reader);
@@ -38,6 +40,34 @@ public class GeoDbConfig {
             throw new IOException("Chave RapidAPI não configurada. Defina RAPIDAPI_KEY ou config.properties.");
         }
         return new GeoDbConfig(key.trim(), host.trim(), baseUrl.trim());
+    }
+
+    /**
+     * Procura o config.properties no diretorio atual e tambem ao lado do JAR/classes
+     * (e nos diretorios pais), para funcionar tanto no NetBeans quanto executando
+     * o JAR a partir da pasta dist.
+     */
+    private static Path findConfig() {
+        List<Path> candidates = new ArrayList<>();
+        candidates.add(Path.of("config.properties"));
+        candidates.add(Path.of(System.getProperty("user.dir", "."), "config.properties"));
+        try {
+            Path code = Path.of(GeoDbConfig.class.getProtectionDomain()
+                    .getCodeSource().getLocation().toURI());
+            Path dir = Files.isDirectory(code) ? code : code.getParent();
+            for (int i = 0; dir != null && i < 4; i++) {
+                candidates.add(dir.resolve("config.properties"));
+                dir = dir.getParent();
+            }
+        } catch (Exception ignored) {
+            // CodeSource indisponivel: usa apenas o diretorio atual.
+        }
+        for (Path p : candidates) {
+            if (p != null && Files.isRegularFile(p)) {
+                return p;
+            }
+        }
+        return null;
     }
 
     private static String getProp(Properties props, String name) {

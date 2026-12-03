@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: br.projeto.restsd.ui.MainFrame
+Created-By: 21.0.12.1 (Oracle Corporation)
+
