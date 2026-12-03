@@ -2,6 +2,9 @@
 
 Cliente desktop Java (Swing) que consome a API REST GeoDB Cities via RapidAPI.
 
+Apresentação Pitch: https://www.youtube.com/watch?v=bQDUdBFy2PA
+
+
 ## Requisitos atendidos
 - Módulo cliente desktop (Java Swing).
 - Acesso à API REST com chamadas GET (mínimo exigido): busca de cidades, detalhes de cidade e busca de países.
